@@ -1,7 +1,26 @@
 {
-  "updatedAt": "2026-12-04T06:25:25.956961+09:00",
+  "updatedAt": "2026-12-04T19:58:30.913900+09:00",
   "note": "PR TIMES 等から自動取得した情報と、手動分(data/manual.json)を統合しています。価格・締切などが空の項目は自動取得分です。詳細は各公式ページでご確認ください。",
   "sales": [
+    {
+      "id": "auto-30c80927c2",
+      "airline": "JAL",
+      "type": "キャンペーン",
+      "title": "J-AIR創立30周年 特別企画 非公開エリアで航空技術の真髄に触れる4日間「J-AIR エンブラエル機 プレミアム体験プログラム」を開催",
+      "summary": "株式会社ジェイエア（本社：大阪府豊中市、代表取締役社長：武井 真剛、以下「J-AIR」）は、2026年8月8日に創立30...",
+      "url": "https://prtimes.jp/main/html/rd/p/000001601.000030684.html",
+      "priceFrom": null,
+      "currency": "JPY",
+      "routes": [],
+      "saleStart": "",
+      "saleEnd": "",
+      "travelPeriod": "",
+      "postedAt": "2026-12-04T15:28:53+09:00",
+      "tags": [
+        "自動取得"
+      ],
+      "source": "PR TIMES"
+    },
     {
       "id": "auto-4f5ec65981",
       "airline": "Jetstar Japan",
@@ -206,25 +225,6 @@
       "saleEnd": "",
       "travelPeriod": "",
       "postedAt": "2026-09-08T16:20:01+09:00",
-      "tags": [
-        "自動取得"
-      ],
-      "source": "PR TIMES"
-    },
-    {
-      "id": "auto-27cd508754",
-      "airline": "JAL",
-      "type": "キャンペーン",
-      "title": "（共同リリース）JALとfav hospitality groupがマイル提携を開始",
-      "summary": "霞ヶ関キャピタル株式会社 fav hospitality group 株式会社 日本航空株式会社 [画像2: https://prtim...",
-      "url": "https://prtimes.jp/main/html/rd/p/000001551.000030684.html",
-      "priceFrom": null,
-      "currency": "JPY",
-      "routes": [],
-      "saleStart": "",
-      "saleEnd": "",
-      "travelPeriod": "",
-      "postedAt": "2026-08-27T17:50:02+09:00",
       "tags": [
         "自動取得"
       ],
