@@ -1,7 +1,26 @@
 {
-  "updatedAt": "2026-12-14T10:41:30.889061+09:00",
+  "updatedAt": "2026-12-14T18:55:55.650750+09:00",
   "note": "PR TIMES 等から自動取得した情報と、手動分(data/manual.json)を統合しています。価格・締切などが空の項目は自動取得分です。詳細は各公式ページでご確認ください。",
   "sales": [
+    {
+      "id": "auto-9709b2b689",
+      "airline": "JAL",
+      "type": "キャンペーン",
+      "title": "JLPGAツアー「資生堂・JAL レディスオープン」を北海道で初開催",
+      "summary": "JALは、2027年7月22日(木)から25日(日)の4日間、北海道恵庭市の恵庭カントリー倶楽部で開催される「資生堂・JAL レディスオープン」に特別協賛します。2025年の特別協賛開始から3度目となる今...",
+      "url": "https://prtimes.jp/main/html/rd/p/000001608.000030684.html",
+      "priceFrom": null,
+      "currency": "JPY",
+      "routes": [],
+      "saleStart": "",
+      "saleEnd": "",
+      "travelPeriod": "",
+      "postedAt": "2026-12-14T15:20:02+09:00",
+      "tags": [
+        "自動取得"
+      ],
+      "source": "PR TIMES"
+    },
     {
       "id": "auto-830fbb3f2d",
       "airline": "JAL",
@@ -149,25 +168,6 @@
       "saleEnd": "",
       "travelPeriod": "",
       "postedAt": "2026-10-30T10:20:01+09:00",
-      "tags": [
-        "自動取得"
-      ],
-      "source": "PR TIMES"
-    },
-    {
-      "id": "auto-d6c50e9cfd",
-      "airline": "JAL",
-      "type": "セール",
-      "title": "（共同リリース）「走る道が、旅になる。」すべてのランナーのためのサブスクリプションサービス「JAL Runners Passport」の提供開始",
-      "summary": "日本航空株式会社 株式会社OFFICE YAGI 日本航空株式会社(本社:東京都品川区、代表取締役社長:鳥...",
-      "url": "https://prtimes.jp/main/html/rd/p/000001585.000030684.html",
-      "priceFrom": null,
-      "currency": "JPY",
-      "routes": [],
-      "saleStart": "",
-      "saleEnd": "",
-      "travelPeriod": "",
-      "postedAt": "2026-10-28T13:20:01+09:00",
       "tags": [
         "自動取得"
       ],
